@@ -83,10 +83,6 @@ We built this during our research for [SIEM Rules, your detection engineering AI
 
 Feel free to [contribute](CONTRIBUTING.md).
 
-## Join the community
-
-[Join the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Creative Commons Attribution 4.0 International Public License](LICENSE).
